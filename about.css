@@ -92,9 +92,15 @@ p {
 }
 
 h3 {
-    color: rgb(16, 113, 197);
+    color: rgb(0, 0, 0);
     text-align: center;
-    font-family: 1942;
+    font-family: alice;
+    font-size: 1.8rem;
+    text-shadow: 
+    -1px -1px 0 rgb(255, 255, 255),
+     1px -1px 0 rgb(255, 255, 255),
+    -1px  1px 0 rgb(255, 255, 255),
+     1px  1px 0 rgb(255, 255, 255);
 }
 
 img {
@@ -112,6 +118,7 @@ img {
 h4 {
     color:white;
     text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
 @font-face {
@@ -120,6 +127,11 @@ h4 {
 }
 
 @font-face {
-    font-family: 1942;
-    src: url(assets/fonts/1942.ttf) ;
+    font-family:1942;
+    src: url(assets/fonts/1942.ttf);
+}
+
+@font-face {
+    font-family: alice;
+    src: url(assets/fonts/Alice_in_Wonderland_3.ttf);
 }
