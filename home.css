@@ -14,6 +14,10 @@ html {
     box-shadow: 10px 10px 20px black;
 }
 
+.nav {
+    box-shadow: 10px 10px 20px black;
+}
+
 .nav ul {
     list-style-type: none;
     margin: 0;
@@ -53,6 +57,7 @@ html {
     justify-content: center;
     display: flex;
     align-content: center;
+    box-shadow: 10px 10px 20px black;
 }
 
 .side-container1 {
@@ -62,6 +67,10 @@ html {
     position: relative;
     bottom: 80vh;
     border-right: solid 1px #ffffff;
+    box-shadow: 10px 10px 20px black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .side-container2 {
@@ -70,8 +79,9 @@ html {
     background-color: rgb(0, 0, 0);
     position: relative;
     left:67vh;
-    bottom: 160vh;
+    bottom: 180.4vh;
     border-left: solid 1px #ffffff;
+    box-shadow: 10px 10px 20px black;
 }
 
 .swing-heil li {
@@ -81,12 +91,16 @@ html {
     padding: 2px 16px;
     text-decoration: none;
     font-size: 10px;
+    position: relative;
+    right: 10vh;
    
 }
 
 .swing-heil img {
     height: 20vh;
     width: 20vh;
+    position: relative;
+    right: 8vh;
 }
 
 .swing-heil {
@@ -99,4 +113,52 @@ html {
 .swing-heil h4 {
     color: #ffffff;
     text-align: center;
+        position: relative;
+    right: 8vh;
+  
+}
+
+h1 {
+    color: aliceblue;
+    position: relative;
+    bottom: 30vh;
+    left: 10vh;
+    font-family: oldenglish;
+        text-shadow: 
+    -2px -2px 0 rgb(248, 135, 91),
+     2px -2px 0 rgb(248, 135, 91),
+    -2px  2px 0 rgb(248, 135, 91),
+     2px 2px 0 rgb(248, 135, 91);
+}
+
+@font-face {
+    font-family: oldenglish;
+    src: url(assets/fonts/old-english.ttf);
+}
+
+@font-face {
+    font-family:1942;
+    src: url(assets/fonts/1942.ttf);
+}
+
+@font-face {
+    font-family: alice;
+    src: url(assets/fonts/Alice_in_Wonderland_3.ttf);
+}
+
+.side-container1 p {
+    color: azure;
+    font-size: 13px;
+    position: relative;
+    bottom:34vh;
+    padding-left:10px;
+    padding-right: 10px;
+}
+
+.pic img {
+    height: 20vh;
+    width: 20vh;
+    position: relative;
+    bottom:145vh;
+  
 }
